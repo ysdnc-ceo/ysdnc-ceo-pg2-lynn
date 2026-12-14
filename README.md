@@ -1,6 +1,6 @@
 # 평택 고덕 우미 린 더 프리미어 분양 상담 페이지
 
-주소: https://pg2-lynn.ysdnc.co.kr/  (저장소 ysdnc-ceo/pg2-lynn, GitHub Pages)
+주소: https://gd-lynn.co.kr/  (저장소 ysdnc-ceo/pg2-lynn, GitHub Pages)
 
 모든 파일을 저장소 루트에 그대로 올립니다. 폴더는 없습니다.
 
@@ -22,5 +22,5 @@ cg_balcony · cg_plaza(투시도), community(커뮤니티 배치도), homeniq, a
 u{타입}_{1 확장기본 | opt 유상옵션}.jpg (평면도, 타입: 84a 84b 84d 94at 94bt 94dt 101a 101b 111at 111bt)
 
 ## 도메인
-CNAME 파일: pg2-lynn.ysdnc.co.kr
-DNS: CNAME 레코드 `pg2-lynn` → `ysdnc-ceo.github.io`
+CNAME 파일: gd-lynn.co.kr
+DNS: A 레코드 @ → 185.199.108.153 / 109.153 / 110.153 / 111.153, CNAME `www` → `ysdnc-ceo.github.io`
